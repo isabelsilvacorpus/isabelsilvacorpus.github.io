@@ -7,7 +7,7 @@ order: 3
 
 <p>
   <span class="news-date">November 2026</span>
-  I will be attending <a href="https://ide.mit.edu/events/2026-conference-on-digital-experimentation-mit-codemit/">CODE@MIT</a> to present some work in progress on the impact of friction in AI writing support on commitment to downstream task outcomes. 
+  I will be attending <a href="https://ide.mit.edu/events/2026-conference-on-digital-experimentation-mit-codemit/">CODE@MIT</a> to present a poster about some ongoing work on the impact of AI writing support on writers' commitment and motivation.
 </p>
 
 <p>
