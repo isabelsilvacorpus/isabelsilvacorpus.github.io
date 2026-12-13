@@ -4,6 +4,10 @@ section_header: News
 order: 3  
 ---
 
+<p>
+  <span class="news-date">December 2026</span>
+  I passed my A-Exam, and am now a PhD Candidate! Hooray! Shoutout to my committee, Mor Naaman, Allison Koenecke, and Angelina Wang. :)
+</p>
 
 <p>
   <span class="news-date">November 2026</span>
